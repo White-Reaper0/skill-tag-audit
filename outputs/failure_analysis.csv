@@ -1,0 +1,92 @@
+jd_id,label,subtype,pattern,predicted_raw,normalized,correct_interpretation,evidence
+JD001,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Teamwork,Teamwork,'Teamwork' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD002,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,React,'React' is required but was not tagged,"You will use React, TypeScript, CSS and JavaScript every day."
+JD003,NORMALIZED (not an error),synonym_variant,,Node,Node.js,'Node' = taxonomy skill 'Node.js',"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git."
+JD003,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Leadership,Leadership,'Leadership' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD003,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Git,'Git' is required but was not tagged,"You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git."
+JD004,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,SEO,SEO,"'SEO' is nice-to-have, not required",Bonus if you have used SEO.
+JD004,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",SAP,SAP,'SAP' is not mentioned in the description,(skill not mentioned in description)
+JD005,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Machine Learning,Machine Learning,'Machine Learning' is not mentioned in the description,(skill not mentioned in description)
+JD005,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Social Media Marketing,Social Media Marketing,"'Social Media Marketing' is nice-to-have, not required",Bonus if you have used Social Media Marketing.
+JD007,NORMALIZED (not an error),synonym_variant,,Financial Modeling,Financial Modelling,'Financial Modeling' = taxonomy skill 'Financial Modelling',"We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST."
+JD007,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Kubernetes,Kubernetes,'Kubernetes' is not mentioned in the description,(skill not mentioned in description)
+JD008,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Time Management,Time Management,'Time Management' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD008,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Machine Learning,'Machine Learning' is required but was not tagged,Join Tarang Media as a Machine Learning Intern for 6 months (remote).
+JD009,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Zendesk,Zendesk,"'Zendesk' is nice-to-have, not required",Bonus if you have used Zendesk.
+JD009,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Microsoft Excel,'Microsoft Excel' is required but was not tagged,"We need someone who knows Customer Support, Microsoft Excel and Written English."
+JD010,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Interviewing,'Interviewing' is required but was not tagged,"You will use Recruiting, Interviewing and HR Operations every day."
+JD010,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,HR Operations,'HR Operations' is required but was not tagged,"You will use Recruiting, Interviewing and HR Operations every day."
+JD011,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Python,Python,"'Python' is nice-to-have, not required",Bonus if you have used Python.
+JD011,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Leadership,Leadership,'Leadership' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD012,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Kubernetes,Kubernetes,'Kubernetes' is not mentioned in the description,(skill not mentioned in description)
+JD013,NORMALIZED (not an error),synonym_variant,,Node,Node.js,'Node' = taxonomy skill 'Node.js',"You will use Node.js, PostgreSQL and Python every day."
+JD013,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Problem Solving,Problem Solving,'Problem Solving' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD013,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,PostgreSQL,'PostgreSQL' is required but was not tagged,"You will use Node.js, PostgreSQL and Python every day."
+JD014,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Content Writing,'Content Writing' is required but was not tagged,"We need someone who knows Research, SEO and Content Writing."
+JD015,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Leadership,Leadership,'Leadership' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD015,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Canva,'Canva' is required but was not tagged,"You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva."
+JD016,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Figma,'Figma' is required but was not tagged,"You must be comfortable with Prototyping, Figma and Design Systems."
+JD017,NORMALIZED (not an error),synonym_variant,,Financial Modeling,Financial Modelling,'Financial Modeling' = taxonomy skill 'Financial Modelling',"Required: Tally, Accounting and Financial Modelling."
+JD018,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Blockchain,Blockchain,'Blockchain' is not mentioned in the description,(skill not mentioned in description)
+JD019,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Teamwork,Teamwork,'Teamwork' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD019,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Written English,'Written English' is required but was not tagged,"We need someone who knows Microsoft Excel, Customer Support and Written English."
+JD020,NORMALIZED (not an error),synonym_variant,,Excel,Microsoft Excel,'Excel' = taxonomy skill 'Microsoft Excel',"We need someone who knows Recruiting, Microsoft Excel and Interviewing."
+JD022,NORMALIZED (not an error),synonym_variant,,JS,JavaScript,'JS' = taxonomy skill 'JavaScript',"We need someone who knows TypeScript, CSS, React, HTML and JavaScript."
+JD022,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Git,Git,"'Git' is nice-to-have, not required","Git is a plus, not a must."
+JD022,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,HTML,'HTML' is required but was not tagged,"We need someone who knows TypeScript, CSS, React, HTML and JavaScript."
+JD023,NORMALIZED (not an error),synonym_variant,,Node,Node.js,'Node' = taxonomy skill 'Node.js',"We need someone who knows Python, Docker, Node.js and REST APIs."
+JD023,NORMALIZED (not an error),synonym_variant,,API,REST APIs,'API' = taxonomy skill 'REST APIs',"We need someone who knows Python, Docker, Node.js and REST APIs."
+JD023,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,PostgreSQL,PostgreSQL,"'PostgreSQL' is nice-to-have, not required",Bonus if you have used PostgreSQL.
+JD023,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Communication,Communication,'Communication' is not an approved skill; should not be tagged,Good communication matters in this team.
+JD025,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Kubernetes,Kubernetes,'Kubernetes' is not mentioned in the description,(skill not mentioned in description)
+JD025,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Leadership,Leadership,'Leadership' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD026,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Leadership,Leadership,'Leadership' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD027,NORMALIZED (not an error),synonym_variant,,Financial Modeling,Financial Modelling,'Financial Modeling' = taxonomy skill 'Financial Modelling',"You will use GST, Accounting, Tally and Financial Modelling every day."
+JD027,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Problem Solving,Problem Solving,'Problem Solving' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD027,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,GST,'GST' is required but was not tagged,"You will use GST, Accounting, Tally and Financial Modelling every day."
+JD027,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Accounting,'Accounting' is required but was not tagged,"You will use GST, Accounting, Tally and Financial Modelling every day."
+JD028,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Python,Python,"'Python' is nice-to-have, not required",Bonus if you have used Python.
+JD028,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Machine Learning,'Machine Learning' is required but was not tagged,Join Lumen Cloud Systems as a Machine Learning Intern for 4 months (hybrid in Delhi NCR).
+JD029,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Customer Support,Customer Support,"'Customer Support' is nice-to-have, not required",Kite Learning is hiring a Customer Support Intern for 3 months (remote).
+JD029,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Zendesk,'Zendesk' is required but was not tagged,"You must be comfortable with Microsoft Excel, Written English and Zendesk."
+JD030,NORMALIZED (not an error),synonym_variant,,Excel,Microsoft Excel,'Excel' = taxonomy skill 'Microsoft Excel',"Required: Microsoft Excel, HR Operations and Recruiting."
+JD030,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Blockchain,Blockchain,'Blockchain' is not mentioned in the description,(skill not mentioned in description)
+JD030,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Leadership,Leadership,'Leadership' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD031,NORMALIZED (not an error),synonym_variant,,Excel,Microsoft Excel,'Excel' = taxonomy skill 'Microsoft Excel',"You will use Data Cleaning, Microsoft Excel, Python and Statistics every day."
+JD031,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Communication,Communication,'Communication' is not an approved skill; should not be tagged,Good communication matters in this team.
+JD033,NORMALIZED (not an error),synonym_variant,,Postgres,PostgreSQL,'Postgres' = taxonomy skill 'PostgreSQL',"Required: Python, Node.js, PostgreSQL and Git."
+JD034,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,SEO,SEO,"'SEO' is nice-to-have, not required",Nice to have: SEO.
+JD035,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Blockchain,Blockchain,'Blockchain' is not mentioned in the description,(skill not mentioned in description)
+JD035,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Social Media Marketing,Social Media Marketing,"'Social Media Marketing' is nice-to-have, not required",Nice to have: Social Media Marketing.
+JD038,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Machine Learning,Machine Learning,"'Machine Learning' is nice-to-have, not required","Pebble Health needs a Machine Learning Intern for 4 months, hybrid in Bengaluru."
+JD039,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Zendesk,Zendesk,"'Zendesk' is nice-to-have, not required","Zendesk is a plus, not a must."
+JD039,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Teamwork,Teamwork,'Teamwork' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD040,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",SAP,SAP,'SAP' is not mentioned in the description,(skill not mentioned in description)
+JD040,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,HR Operations,HR Operations,"'HR Operations' is nice-to-have, not required","HR Operations is a plus, not a must."
+JD040,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Leadership,Leadership,'Leadership' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD041,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Machine Learning,Machine Learning,'Machine Learning' is not mentioned in the description,(skill not mentioned in description)
+JD041,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Power BI,'Power BI' is required but was not tagged,"You must be comfortable with Power BI, Data Cleaning and Microsoft Excel."
+JD043,NORMALIZED (not an error),synonym_variant,,Node,Node.js,'Node' = taxonomy skill 'Node.js',"Required: REST APIs, PostgreSQL and Node.js."
+JD043,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Git,Git,"'Git' is nice-to-have, not required",Nice to have: Git.
+JD043,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,REST APIs,'REST APIs' is required but was not tagged,"Required: REST APIs, PostgreSQL and Node.js."
+JD043,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,PostgreSQL,'PostgreSQL' is required but was not tagged,"Required: REST APIs, PostgreSQL and Node.js."
+JD044,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",SAP,SAP,'SAP' is not mentioned in the description,(skill not mentioned in description)
+JD044,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Research,Research,"'Research' is nice-to-have, not required",Bonus if you have used Research.
+JD044,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Copy Editing,'Copy Editing' is required but was not tagged,"Required: SEO, Content Writing and Copy Editing."
+JD045,NORMALIZED (not an error),synonym_variant,,Social Media,Social Media Marketing,'Social Media' = taxonomy skill 'Social Media Marketing',"You will use Copywriting, Email Marketing and Social Media Marketing every day."
+JD045,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Copywriting,'Copywriting' is required but was not tagged,"You will use Copywriting, Email Marketing and Social Media Marketing every day."
+JD046,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Wireframing,Wireframing,"'Wireframing' is nice-to-have, not required",Nice to have: Wireframing.
+JD046,WRONG,out_of_taxonomy,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",Problem Solving,Problem Solving,'Problem Solving' is not an approved skill; should not be tagged,(skill not mentioned in description)
+JD046,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Design Systems,'Design Systems' is required but was not tagged,"You will use User Research, Design Systems, Figma and Prototyping every day."
+JD046,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Figma,'Figma' is required but was not tagged,"You will use User Research, Design Systems, Figma and Prototyping every day."
+JD047,NORMALIZED (not an error),synonym_variant,,Excel,Microsoft Excel,'Excel' = taxonomy skill 'Microsoft Excel',"You will use Tally, Financial Modelling, GST and Microsoft Excel every day."
+JD047,NORMALIZED (not an error),synonym_variant,,Financial Modeling,Financial Modelling,'Financial Modeling' = taxonomy skill 'Financial Modelling',"You will use Tally, Financial Modelling, GST and Microsoft Excel every day."
+JD047,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Accounting,Accounting,"'Accounting' is nice-to-have, not required",Nice to have: Accounting.
+JD047,WRONG,unsupported_by_text,"P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",SAP,SAP,'SAP' is not mentioned in the description,(skill not mentioned in description)
+JD048,NORMALIZED (not an error),synonym_variant,,ML,Machine Learning,'ML' = taxonomy skill 'Machine Learning',"Saffron Foods needs a Machine Learning Intern for 3 months, hybrid in Delhi NCR."
+JD048,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,PyTorch,PyTorch,"'PyTorch' is nice-to-have, not required",Bonus if you have used PyTorch.
+JD049,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Zendesk,Zendesk,"'Zendesk' is nice-to-have, not required","Zendesk is a plus, not a must."
+JD049,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Microsoft Excel,'Microsoft Excel' is required but was not tagged,"You will use Microsoft Excel, Customer Support and Written English every day."
+JD049,MISSING,missed_required,P1 Under-tagging of explicitly required skills,,Customer Support,'Customer Support' is required but was not tagged,Pebble Health is hiring a Customer Support Intern for 3 months (in Pune).
+JD050,NORMALIZED (not an error),synonym_variant,,Excel,Microsoft Excel,'Excel' = taxonomy skill 'Microsoft Excel',"Required: HR Operations, Microsoft Excel and Recruiting."
+JD050,WRONG,optional_tagged_as_required,P3 Nice-to-have skills tagged as required,Interviewing,Interviewing,"'Interviewing' is nice-to-have, not required",Nice to have: Interviewing.

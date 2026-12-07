@@ -1,0 +1,296 @@
+{
+  "protocol": "primary: lenient synonym normalization; nice-to-have predictions count as WRONG; ambiguous title skills follow the text (optional)",
+  "n_jobs": 50,
+  "total_predicted_tags_raw": 200,
+  "total_predicted_tags_after_normalization_dedup": 200,
+  "ground_truth_required_skills": 177,
+  "ground_truth_optional_skills": 50,
+  "jobs_flagged_for_manual_review": [
+    "JD029",
+    "JD038"
+  ],
+  "micro": {
+    "tp": 152,
+    "fp": 48,
+    "fn": 25,
+    "predicted_scored": 200,
+    "required_total": 177,
+    "precision": 0.76,
+    "recall": 0.8588,
+    "f1": 0.8064,
+    "wrong_rate": 0.24,
+    "miss_rate": 0.1412
+  },
+  "macro": {
+    "precision": 0.7783,
+    "precision_jobs_defined": 50,
+    "precision_jobs_undefined": 0,
+    "recall": 0.8513,
+    "recall_jobs_defined": 50,
+    "recall_jobs_undefined": 0,
+    "f1": 0.7964,
+    "f1_jobs_defined": 50,
+    "f1_jobs_undefined": 0
+  },
+  "optional_skill_predictions": {
+    "count": 20,
+    "jobs": [
+      "JD004",
+      "JD005",
+      "JD009",
+      "JD011",
+      "JD022",
+      "JD023",
+      "JD028",
+      "JD029",
+      "JD034",
+      "JD035",
+      "JD038",
+      "JD039",
+      "JD040",
+      "JD043",
+      "JD044",
+      "JD046",
+      "JD047",
+      "JD048",
+      "JD049",
+      "JD050"
+    ],
+    "share_of_optional_skills_tagged": 0.4
+  },
+  "error_subtype_counts": {
+    "missed_required": 25,
+    "optional_tagged_as_required": 20,
+    "synonym_variant": 18,
+    "out_of_taxonomy": 16,
+    "unsupported_by_text": 12
+  },
+  "miss_rate_by_required_cue": {
+    "We need someone who knows": {
+      "jobs": 14,
+      "tp": 43,
+      "fn": 4,
+      "miss_rate": 0.0851
+    },
+    "You will use ... every day": {
+      "jobs": 19,
+      "tp": 56,
+      "fn": 13,
+      "miss_rate": 0.1884
+    },
+    "You must be comfortable with": {
+      "jobs": 7,
+      "tp": 23,
+      "fn": 5,
+      "miss_rate": 0.1786
+    },
+    "Required:": {
+      "jobs": 10,
+      "tp": 30,
+      "fn": 3,
+      "miss_rate": 0.0909
+    }
+  },
+  "miss_spread": {
+    "distinct_skills_missed": 21,
+    "max_misses_for_one_skill": 2,
+    "missed_position_counts": {
+      "1": 7,
+      "2": 8,
+      "3": 6,
+      "4": 3,
+      "5": 1
+    },
+    "missed_last_item_in_list": 7,
+    "miss_rate_by_role": {
+      "Customer Support Intern": {
+        "tp": 10,
+        "fn": 5,
+        "miss_rate": 0.3333
+      },
+      "Backend Developer Intern": {
+        "tp": 15,
+        "fn": 4,
+        "miss_rate": 0.2105
+      },
+      "UI/UX Design Intern": {
+        "tp": 14,
+        "fn": 3,
+        "miss_rate": 0.1765
+      },
+      "Content Writer Intern": {
+        "tp": 13,
+        "fn": 2,
+        "miss_rate": 0.1333
+      },
+      "HR Intern": {
+        "tp": 13,
+        "fn": 2,
+        "miss_rate": 0.1333
+      },
+      "Marketing Intern": {
+        "tp": 16,
+        "fn": 2,
+        "miss_rate": 0.1111
+      },
+      "Finance Intern": {
+        "tp": 16,
+        "fn": 2,
+        "miss_rate": 0.1111
+      },
+      "Frontend Developer Intern": {
+        "tp": 17,
+        "fn": 2,
+        "miss_rate": 0.1053
+      },
+      "Machine Learning Intern": {
+        "tp": 20,
+        "fn": 2,
+        "miss_rate": 0.0909
+      },
+      "Data Analyst Intern": {
+        "tp": 18,
+        "fn": 1,
+        "miss_rate": 0.0526
+      }
+    }
+  },
+  "wrong_tags_explained_by_patterns": 48,
+  "jobs_with_perfect_tags": [
+    "JD006",
+    "JD017",
+    "JD020",
+    "JD021",
+    "JD024",
+    "JD032",
+    "JD033",
+    "JD036",
+    "JD037",
+    "JD042"
+  ],
+  "failure_patterns": [
+    {
+      "pattern": "P1 Under-tagging of explicitly required skills",
+      "error_count": 25,
+      "subtype_counts": {
+        "missed_required": 25
+      },
+      "jobs_affected": 20,
+      "why": "Skills named in the required-skills sentence are dropped. The misses look unsystematic, so this is incomplete extraction rather than a blind spot for one skill.",
+      "impact": "Qualified students never see the role (hidden jobs).",
+      "example_jd_ids": [
+        "JD010",
+        "JD027",
+        "JD043"
+      ]
+    },
+    {
+      "pattern": "P2 Tags not grounded in the text (off-taxonomy soft skills, unrelated tech)",
+      "error_count": 28,
+      "subtype_counts": {
+        "out_of_taxonomy": 16,
+        "unsupported_by_text": 12
+      },
+      "jobs_affected": 25,
+      "why": "The model adds generic soft skills (Leadership, Teamwork) and unrelated taxonomy skills (Kubernetes, Blockchain, SAP) that appear nowhere in the description; output is not constrained to the taxonomy or to evidence in the text.",
+      "impact": "Students are matched on skills the job never asked for; off-taxonomy tags cannot be matched at all.",
+      "example_jd_ids": [
+        "JD025",
+        "JD030",
+        "JD040"
+      ]
+    },
+    {
+      "pattern": "P3 Nice-to-have skills tagged as required",
+      "error_count": 20,
+      "subtype_counts": {
+        "optional_tagged_as_required": 20
+      },
+      "jobs_affected": 20,
+      "why": "The model does not read requirement-strength cues ('Bonus if', 'Nice to have', 'is a plus, not a must') and treats every mentioned skill alike.",
+      "impact": "Students who lack an optional skill are wrongly filtered out, or ranked as missing it.",
+      "example_jd_ids": [
+        "JD004",
+        "JD005",
+        "JD009"
+      ]
+    }
+  ],
+  "sensitivity": {
+    "optional_predictions_excluded": {
+      "micro": {
+        "tp": 152,
+        "fp": 28,
+        "fn": 25,
+        "predicted_scored": 180,
+        "required_total": 177,
+        "precision": 0.8444,
+        "recall": 0.8588,
+        "f1": 0.8515,
+        "wrong_rate": 0.1556,
+        "miss_rate": 0.1412
+      },
+      "macro": {
+        "precision": 0.8667,
+        "precision_jobs_defined": 50,
+        "precision_jobs_undefined": 0,
+        "recall": 0.8513,
+        "recall_jobs_defined": 50,
+        "recall_jobs_undefined": 0,
+        "f1": 0.8375,
+        "f1_jobs_defined": 50,
+        "f1_jobs_undefined": 0
+      }
+    },
+    "strict_no_synonym_mapping": {
+      "micro": {
+        "tp": 134,
+        "fp": 66,
+        "fn": 43,
+        "predicted_scored": 200,
+        "required_total": 177,
+        "precision": 0.67,
+        "recall": 0.7571,
+        "f1": 0.7109,
+        "wrong_rate": 0.33,
+        "miss_rate": 0.2429
+      },
+      "macro": {
+        "precision": 0.685,
+        "precision_jobs_defined": 50,
+        "precision_jobs_undefined": 0,
+        "recall": 0.7527,
+        "recall_jobs_defined": 50,
+        "recall_jobs_undefined": 0,
+        "f1": 0.7025,
+        "f1_jobs_defined": 50,
+        "f1_jobs_undefined": 0
+      }
+    },
+    "ambiguous_title_skills_as_required": {
+      "micro": {
+        "tp": 154,
+        "fp": 46,
+        "fn": 25,
+        "predicted_scored": 200,
+        "required_total": 179,
+        "precision": 0.77,
+        "recall": 0.8603,
+        "f1": 0.8127,
+        "wrong_rate": 0.23,
+        "miss_rate": 0.1397
+      },
+      "macro": {
+        "precision": 0.7883,
+        "precision_jobs_defined": 50,
+        "precision_jobs_undefined": 0,
+        "recall": 0.853,
+        "recall_jobs_defined": 50,
+        "recall_jobs_undefined": 0,
+        "f1": 0.802,
+        "f1_jobs_defined": 50,
+        "f1_jobs_undefined": 0
+      }
+    }
+  }
+}

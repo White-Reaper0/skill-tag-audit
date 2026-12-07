@@ -1,0 +1,14 @@
+raw_tag,canonical_skill,mapping_type,confidence,rationale
+Excel,Microsoft Excel,short form,high,Common short name for the same product.
+Node,Node.js,short form,high,Same runtime; '.js' suffix dropped.
+JS,JavaScript,abbreviation,high,Standard abbreviation.
+Postgres,PostgreSQL,short form,high,Official alternative name of the same database.
+ML,Machine Learning,abbreviation,high,Standard abbreviation.
+Financial Modeling,Financial Modelling,spelling variant,high,US vs UK spelling of the same skill.
+API,REST APIs,broader term,judgement,Generic 'API' is broader than REST; REST APIs is the only API skill in the taxonomy. Flagged.
+Social Media,Social Media Marketing,truncation,judgement,Truncated name; Social Media Marketing is the only social-media skill in the taxonomy. Flagged.
+Communication,,no taxonomy equivalent,n/a,"Not in the approved taxonomy and not a variant of any taxonomy skill; counted as WRONG. Seen in: JD023, JD031"
+Leadership,,no taxonomy equivalent,n/a,"Not in the approved taxonomy and not a variant of any taxonomy skill; counted as WRONG. Seen in: JD003, JD011, JD015, JD025, JD026, JD030, JD040"
+Problem Solving,,no taxonomy equivalent,n/a,"Not in the approved taxonomy and not a variant of any taxonomy skill; counted as WRONG. Seen in: JD013, JD027, JD046"
+Teamwork,,no taxonomy equivalent,n/a,"Not in the approved taxonomy and not a variant of any taxonomy skill; counted as WRONG. Seen in: JD001, JD019, JD039"
+Time Management,,no taxonomy equivalent,n/a,Not in the approved taxonomy and not a variant of any taxonomy skill; counted as WRONG. Seen in: JD008
