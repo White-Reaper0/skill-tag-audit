@@ -137,11 +137,11 @@ flowchart LR
 | Check | Result |
 |---|---|
 | Fresh virtual environment → `pip install -r requirements.txt` → `python main.py` | every output **byte-for-byte identical** |
-| Labels re-derived by a second, separately written method | agrees on **50 / 50** jobs |
+| Labels re-derived by a second, separately written method (a test) | agrees on **50 / 50** jobs |
 | TP / FP / FN recounted from the CSV vs the JSON | identical |
 | Built-in self-check | the run fails if correct + missing ≠ required for any job |
 | Report length | the PDF build fails if the report runs past one page |
-| Unit tests | 20 tests: formulas, zero denominators, synonyms, duplicates, label independence, input validation |
+| Unit tests | 21 tests: formulas, zero denominators, synonyms, duplicates, label independence, input validation |
 
 ---
 
@@ -150,7 +150,7 @@ flowchart LR
 ```bash
 pip install -r requirements.txt
 python main.py        # rebuilds outputs/ and reports/
-python -m pytest      # 20 tests
+python -m pytest      # 21 tests
 ```
 
 ## Repository map
@@ -185,4 +185,4 @@ main.py                     runs the whole pipeline
 
 ## AI assistance
 
-Built with Claude (Anthropic): the code, extraction rules, synonym table, pattern grouping and drafts of this README and the report. The labels were checked against the text automatically, by two separate methods. Rows marked `human_verified = False` have not yet had human review; the report states what the author checked by hand.
+Built with Claude (Anthropic): the code, extraction rules, synonym table, pattern grouping and drafts of this README and the report. The labels were checked against the text automatically, by two separate methods. The author reviewed the method and results but did not hand-verify individual labels, so every row is marked `human_verified = False`.

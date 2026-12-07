@@ -134,7 +134,9 @@ def build_report(metrics: dict, patterns: list[dict], path: Path) -> int:
     story.append(P(
         "Claude (Anthropic) wrote the Python pipeline, extraction rules, synonym table, pattern grouping and "
         "a draft of this report, and checked all 50 labels against the text. "
-        "[Submitter: state which labels you checked by hand and what you changed.] "
+        "The author reviewed the method and results; no labels were changed by hand. Labels were "
+        "cross-checked by a second, separately written method (agreement on 50/50 JDs); individual "
+        "labels have not been hand-verified. "
         "Limits: all 50 JDs follow one template, so text-cue labelling is near-exact here but would need human "
         "labels on free-form JDs; small samples per role."))
 

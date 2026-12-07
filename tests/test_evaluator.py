@@ -135,3 +135,29 @@ def test_loader_rejects_duplicate_ids(tmp_path):
                   "description": ["d", "d"], "model_tags": ["A", "B"]}).to_csv(p, index=False)
     with pytest.raises(DataValidationError, match="Duplicate"):
         load_job_descriptions(p)
+
+
+# --- independent cross-check of all 50 real labels ---------------------------------------------
+def _independent_labels(title: str, description: str) -> tuple[set[str], set[str]]:
+    """Separately written method: find every taxonomy mention after the job title; a mention is
+    nice-to-have if its sentence contains an optional marker, otherwise required."""
+    import re
+    body = description.split(title, 1)[1]
+    req, opt = set(), set()
+    for sentence in re.split(r"\.\s+(?=[A-Z])", body):
+        found, rest = set(), sentence
+        for skill in sorted(TAX, key=len, reverse=True):
+            pat = r"(?<![\w.])" + re.escape(skill) + r"(?![\w]|\.\w)"
+            if re.search(pat, rest):
+                found.add(skill)
+                rest = re.sub(pat, "#", rest)
+        markers = ("Bonus if", "Nice to have", "is a plus, not a must")
+        (opt if any(m in sentence for m in markers) else req).update(found)
+    return req, opt
+
+
+def test_labels_agree_with_independent_method_on_all_jobs():
+    df = load_job_descriptions(Path(__file__).resolve().parents[1] / "data" / "job-descriptions-tagged.csv")
+    for row in df.itertuples():
+        a = annotate_description(row.jd_id, row.title, row.description, TAX)
+        assert (set(a.required), set(a.optional)) == _independent_labels(row.title, row.description), row.jd_id
