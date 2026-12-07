@@ -80,7 +80,7 @@ def build_report(metrics: dict, patterns: list[dict], path: Path) -> int:
             ["F1", pct(m["f1"]), f"TP {m['tp']}, FP {m['fp']}, FN {m['fn']}"],
             ["Average per JD (precision / recall / F1)",
              f"{pct(mac['precision'])} / {pct(mac['recall'])} / {pct(mac['f1'])}",
-             f"defined for all {mac['precision_jobs_defined']} JDs"],
+             f"defined for {mac['precision_jobs_defined']} of {metrics['n_jobs']} JDs"],
             ["Nice-to-have skills tagged as if required", pct(opt["share_of_optional_skills_tagged"]),
              f"{opt['count']} of {metrics['ground_truth_optional_skills']}"]]
     t = Table(rows, colWidths=[70 * mm, 45 * mm, 67 * mm])
@@ -106,7 +106,7 @@ def build_report(metrics: dict, patterns: list[dict], path: Path) -> int:
              1: "", 2: ""}
     prow = [["Pattern", "Why it happens / impact on matching", "Examples (jd_id)"]]
     for i, p in enumerate(patterns):
-        verb = VERB[next(iter(p["subtype_counts"]))]
+        verb = VERB[next(iter(p["subtype_counts"]), "out_of_taxonomy")]  # pattern may have 0 errors
         prow.append([C(f"<b>{p['pattern'][3:]}</b><br/>{p['error_count']} errors in {p['jobs_affected']} JDs"),
                      C(f"{p['why']}{extra[i]} <i>Impact:</i> {p['impact']}"), C(_examples(p, verb))])
     pt = Table(prow, colWidths=[36 * mm, 78 * mm, 68 * mm])
